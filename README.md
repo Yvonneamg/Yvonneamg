@@ -5,7 +5,7 @@
 
 
 ## About Me
-I hold an MSc in Applied Mathematics and a BSc in Actuarial Science. My interests lie in applying mathematical, statistical and computational methods to investigate complex real world problems, particularly in health and disease modelling.
+I hold an MSc in Applied Mathematics and a BSc in Actuarial Science. My interests lie in applying mathematical, statistical and computational methods to investigate complex real world problems across field including health and disease modelling.
 
 My research experience includes developing a hybrid physiological agent based model of Type 2 diabetes mellitus, combining ordinary differential equations, population heterogeneity, probabilistic parameters and behavioral inputs to investigate metabolic progression. The work involved Python, JAX, numerical simulation and calibration using publicly available NHANES data.
 
